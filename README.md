@@ -8,10 +8,6 @@
 <h3 align="center">Software Engineer | Cybersecurity Enthusiast | Web3 Explorer | OSS Contributor</h3>
 
 <p align="center">
-  Also known as <strong>MerlinTheWhiz</strong>
-</p>
-
-<p align="center">
   <a href="https://git.io/typing-svg">
     <img
       src="https://readme-typing-svg.demolab.com?font=Kanit&size=30&pause=1000&speed=45&color=008AFA&background=FAFAFA00&center=true&width=700&lines=Your+Next+Favourite+Developer;MerlinTheWhiz+at+your+Service+%F0%9F%A7%99%E2%80%8D%E2%99%82%EF%B8%8F;Design+Meets+Functionality;Your+Vision,+My+Craft;From+Idea+to+Product;Let%E2%80%99s+Build+Something+Legendary"
