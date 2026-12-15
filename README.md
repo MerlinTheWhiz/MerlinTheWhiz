@@ -4,8 +4,12 @@
 
 
 
-<h1 align="center">👋 Hi, I'm MerlinTheWhiz</h1>
+<h1 align="center">👋 Hi, I'm Michael Anokam a.k.a MerlinTheWhiz</h1>
 <h3 align="center">Software Engineer | Cybersecurity Enthusiast | Web3 Explorer | OSS Contributor</h3>
+
+<p align="center">
+  Also known as <strong>MerlinTheWhiz</strong>
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
