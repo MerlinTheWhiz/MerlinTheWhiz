@@ -72,9 +72,9 @@ Below are the current personal projects I'm working on. You can visit my repo li
     </td>
     <!-- Blackfrica Card -->
     <td align="center" valign="top" width="50%" style="padding:10px; border:1px solid #ddd; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
-      <img width="1920" height="916" alt="17715134891598056632817992872693" src="https://github.com/user-attachments/assets/988a2ae3-7177-4dc2-b5d7-38d49834d8fe" /><br>
+      <img width="1920" height="918" alt="Blackfrica landing page" src="assets/blackfrica.png" /><br>
       <b><a href="https://blackfrica.vercel.app">Blackfrica</a></b><br>
-      Web3 platform celebrating African digital culture, built with Next.js, Framer motion and TailwindCSS. (WIP)
+      Landing page for an African culture NFT marketplace, showcasing art, fashion, and digital ownership with custom illustrated lettering. Built to show full brand identity.
     </td>
   </tr>
 </table>
