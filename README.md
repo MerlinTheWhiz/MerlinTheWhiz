@@ -74,7 +74,7 @@ Below are the current personal projects I'm working on. You can visit my repo li
     <td align="center" valign="top" width="50%" style="padding:10px; border:1px solid #ddd; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
       <img width="1920" height="918" alt="Blackfrica landing page" src="assets/blackfrica.png" /><br>
       <b><a href="https://blackfrica.vercel.app">Blackfrica</a></b><br>
-      Landing page for an African culture NFT marketplace, showcasing art, fashion, and digital ownership with custom illustrated lettering. Built to show full brand identity.
+      Landing page for an African culture NFT marketplace, built to show full brand identity.
     </td>
   </tr>
 </table>
